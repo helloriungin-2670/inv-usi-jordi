@@ -1,4 +1,4 @@
-import {wedding,photos,sampleWishes} from './data.js?v=20261216';
+import {wedding,photos,sampleWishes} from './data.js?v=20261216e';
 import './scroll-motion.js?v=20261216';
 const $=selector=>document.querySelector(selector);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -97,7 +97,7 @@ updateCountdown();const countdownTimer=setInterval(updateCountdown,1000);window.
 
 document.querySelectorAll('.calendar-action').forEach(button=>button.addEventListener('click',()=>{
  const url=new URL('https://calendar.google.com/calendar/render');
- const baseDetails='Pernikahan Usi Sulisnawati & Jordi Febrian. Akad Nikah: 09:00 – 10:00 WITA | Resepsi: 10:00 WITA – Selesai | Cake Cutting Ceremony: 20:00 WITA.';
+ const baseDetails='Pernikahan Usi Sulisnawati & Jordi Febrian. Akad Nikah: 09:00 – 10:00 WITA | Resepsi: 10:00 WITA – Selesai.';
  const fullDetails=wedding.url?`${baseDetails} | ${wedding.url}`:baseDetails;
  Object.entries({
   action:'TEMPLATE',
