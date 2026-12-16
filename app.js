@@ -135,9 +135,10 @@ document.querySelectorAll('.copy-account,#copy-account').forEach(btn=>{
   if(!copied)copied=copyFallback(acc);
   const label=btn.querySelector('span');
   if(label){
+   if(!label.dataset.defaultText)label.dataset.defaultText=label.textContent;
    clearTimeout(copyLabelTimer);
-   label.textContent='Nomor Rekening Tersalin';
-   copyLabelTimer=setTimeout(()=>{label.textContent='Salin Nomor Rekening'},2400);
+   label.textContent='Copied';
+   copyLabelTimer=setTimeout(()=>{label.textContent=label.dataset.defaultText||'Copy'},2400);
   }
   showToast(copied?'Nomor rekening berhasil disalin.':'Nomor rekening: '+acc);
  });
