@@ -1,7 +1,7 @@
 export const wedding={
  theme:'Wedding Embroidery',demo:false,
  url:'https://usi-jordi.riungin.my.id',
- bride:{nickname:'Usi',fullName:'Usi Sulisnawati',father:'Susianto',mother:'A Jumiati'},
+ bride:{nickname:'Usi',fullName:'Usi Sulisnawati, S.E.',father:'Susianto',mother:'A Jumiati'},
  groom:{nickname:'Jordi',fullName:'Jordi Febrian',father:'Rusdi',mother:'Fitria'},
  date:'2027-01-17',start:'2027-01-17T09:00:00+08:00',end:'2027-01-17T22:00:00+08:00',
  venue:'Kediaman Mempelai Wanita',
