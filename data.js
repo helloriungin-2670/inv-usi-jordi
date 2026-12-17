@@ -24,6 +24,6 @@ export const photos=[
  {src:'assets/gallery-8.webp?v=20261216d',alt:'Usi dan Jordi berjalan menuruni jembatan taman'},
  {src:'assets/gallery-9.webp?v=20261216d',alt:'Potret Usi dan Jordi di tepi kolam hijau'},
  {src:'assets/gallery-10.webp?v=20261216d',alt:'Usi dan Jordi berpadu dengan panorama perbukitan'},
- {src:'assets/gallery-11.webp?v=20261216d',alt:'Potret monokrom Usi dan Jordi bergandengan tangan'}
+ {src:'assets/gallery-7.webp?v=20261217',alt:'Langkah bahagia Usi dan Jordi di rerumputan'}
 ];
 export const sampleWishes=[];
