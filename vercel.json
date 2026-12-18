@@ -4,6 +4,6 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/((?!assets/|licenses/|preview$)[^/.]+)", "destination": "/index.html" }
+    { "source": "/((?!preview$|.*\\.)[^/]+)", "destination": "/" }
   ]
 }
