@@ -2,5 +2,8 @@
   "framework": null,
   "buildCommand": null,
   "outputDirectory": ".",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/((?!assets/|licenses/|preview$)[^/.]+)", "destination": "/index.html" }
+  ]
 }

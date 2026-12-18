@@ -935,3 +935,64 @@ form textarea::placeholder {
     animation: none !important;
   }
 }
+
+/* Private Access Fallback (403 Device Locked / 404 / Missing UID) */
+.access-fallback {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 24px 28px;
+  text-align: center;
+}
+.access-fallback-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 44px 28px 40px;
+  border: 1px solid #6a825866;
+  outline: 1px solid #6a825833;
+  outline-offset: 6px;
+  background: #ffffffea;
+  box-shadow: 0 18px 50px #2c352714;
+}
+.access-fallback-monogram {
+  font: 30px var(--serif);
+  color: var(--wine);
+  margin-bottom: 18px;
+}
+.access-fallback-monogram i {
+  font: 27px var(--script);
+  margin: 0 3px;
+}
+.access-fallback-card h1 {
+  font: 400 clamp(28px, 6vw, 38px)/1.2 var(--serif);
+  color: var(--wine);
+  letter-spacing: -.02em;
+  margin: 0;
+}
+.access-fallback-message {
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--ink);
+}
+.access-fallback-note {
+  margin-top: 12px;
+}
+.access-fallback-note:empty {
+  display: none;
+}
+.access-fallback-retry {
+  margin-top: 24px;
+}
+.access-fallback-credit {
+  font-size: 9px;
+  letter-spacing: .06em;
+  opacity: .65;
+  margin-top: 28px;
+  color: var(--ink);
+}
+.access-fallback-credit a {
+  color: var(--wine);
+  text-underline-offset: 3px;
+}

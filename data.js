@@ -12,7 +12,8 @@ export const wedding={
   {bank:'Bank BRI',account:'111301000663561',holder:'Usi Sulisnawati'},
   {bank:'Bank BRI',account:'111301005794537',holder:'Jordi Febrian'}
  ],
- rsvpEndpoint:'https://script.google.com/macros/s/AKfycbz4kStp8aLEuN6zop_snJQpyZmzZ628A0y5--hfc7uFyz0gfB1D2j7iCInDyka8PU0J/exec'
+ apiBaseUrl:'https://api.riungin.id',
+ eventSlug:'usi-jordi'
 };
 export const photos=[
  {src:'assets/gallery-1.webp?v=20261216d',alt:'Momen Usi dan Jordi di padang hijau'},
