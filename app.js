@@ -1,5 +1,5 @@
-import {wedding,photos,sampleWishes} from './data.js?v=20261218';
-import './scroll-motion.js?v=20261216';
+import {wedding,photos,sampleWishes} from './data.js?v=20261226fix';
+import './scroll-motion.js?v=20261226fix';
 const $=selector=>document.querySelector(selector);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cover=$('#cover'),main=$('#invitation'),scene=$('#keepsake-scene'),musicToggle=$('#music-toggle'),fallbackSection=$('#access-fallback');
